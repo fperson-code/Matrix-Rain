@@ -170,7 +170,6 @@ class MatrixRain:
             # Fallbacks
             os.path.join(BASE_DIR, FONT_NAME),
             os.path.join(BASE_DIR, "fonts", FONT_NAME),
-            os.path.join(BASE_DIR, FONT_NAME),
             FONT_NAME
         ]
 
@@ -330,4 +329,5 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"[!] Error: {e}")
         pygame.quit()
+
         sys.exit(1)
