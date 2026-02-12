@@ -1,4 +1,4 @@
-# Matrix Rain Effect
+# Matrix Rain
 
 Simple Matrix-style falling characters animation made with Pygame.
 
